@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#16202C" stroke-width="0.6"/>
+    </pattern>
+  </defs>
+  <rect width="920" height="340" fill="#0C1117"/>
+  <rect width="920" height="340" fill="url(#grid)"/>
+
+  <!-- Header -->
+  <rect x="16" y="14" width="888" height="34" rx="4" fill="#111821" stroke="#243042"/>
+  <text x="30" y="35" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#F472B6">MODULE E · DOUBLE ABSORPTION (IPAT T-301 &amp; FAT T-302) : SO3 + H2O -&gt; H2SO4 (98.5%)</text>
+  <text x="890" y="35" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="#34D399">Efficacite absorption : 99.94%</text>
+
+  <!-- Gas paths -->
+  <line x1="28" y1="204" x2="124" y2="204" stroke="#F97316" stroke-width="4.5"/>
+  <polygon points="120,199 128,204 120,209" fill="#F97316"/>
+  <text x="76" y="191" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#FB923C">Gaz Lit 3 (SO3)</text>
+
+  <line x1="176" y1="82" x2="176" y2="62" stroke="#FB923C" stroke-width="3.5"/>
+  <line x1="176" y1="62" x2="348" y2="62" stroke="#FB923C" stroke-width="3.5"/>
+  <polygon points="344,57 352,62 344,67" fill="#FB923C"/>
+  <text x="262" y="55" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#FDBA74">Retour vers Lit 4 (R-201)</text>
+
+  <line x1="418" y1="204" x2="508" y2="204" stroke="#FB923C" stroke-width="4"/>
+  <polygon points="504,199 512,204 504,209" fill="#FB923C"/>
+  <text x="463" y="191" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#FDBA74">Gaz Lit 4</text>
+
+  <line x1="560" y1="82" x2="560" y2="62" stroke="#64748B" stroke-width="3.5"/>
+  <line x1="560" y1="62" x2="720" y2="62" stroke="#64748B" stroke-width="3.5"/>
+  <polygon points="716,57 724,62 716,67" fill="#64748B"/>
+  <text x="642" y="55" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#94A3B8">CHEMINEE (&lt; 400 ppm SO2)</text>
+
+  <!-- IPAT Acid loop -->
+  <line x1="176" y1="234" x2="176" y2="274" stroke="#DB2777" stroke-width="3.5"/>
+  <line x1="176" y1="274" x2="368" y2="274" stroke="#DB2777" stroke-width="3.5"/>
+  <line x1="368" y1="274" x2="368" y2="104" stroke="#DB2777" stroke-width="3.5"/>
+  <line x1="368" y1="104" x2="228" y2="104" stroke="#DB2777" stroke-width="3.5"/>
+  <polygon points="232,99 224,104 232,109" fill="#DB2777"/>
+
+  <!-- Dilution water FV-402 -->
+  <line x1="28" y1="274" x2="166" y2="274" stroke="#38BDF8" stroke-width="3"/>
+  <polygon points="162,269 170,274 162,279" fill="#38BDF8"/>
+  <polygon points="80,266 92,274 80,282" fill="#0F2333" stroke="#38BDF8" stroke-width="1.4"/>
+  <polygon points="104,266 92,274 104,282" fill="#0F2333" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="92" y="297" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#38BDF8">FV-402 (AIC-301)</text>
+  <text x="92" y="310" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8" fill="#BAE6FD">Eau DM 16.2 t/h</text>
+
+  <!-- FAT Acid loop + Export -->
+  <line x1="560" y1="234" x2="560" y2="274" stroke="#DB2777" stroke-width="3.2"/>
+  <line x1="560" y1="274" x2="730" y2="274" stroke="#DB2777" stroke-width="3.2"/>
+  <line x1="730" y1="274" x2="730" y2="104" stroke="#DB2777" stroke-width="3.2"/>
+  <line x1="730" y1="104" x2="612" y2="104" stroke="#DB2777" stroke-width="3.2"/>
+  <polygon points="616,99 608,104 616,109" fill="#DB2777"/>
+
+  <line x1="730" y1="186" x2="882" y2="186" stroke="#DB2777" stroke-width="4"/>
+  <polygon points="878,181 886,186 878,191" fill="#DB2777"/>
+  <text x="812" y="175" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#F472B6">Produit H2SO4 98.5%</text>
+  <text x="812" y="203" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#34D399">83.4 t/h -&gt; TK-301..304</text>
+
+  <!-- T-301 IPAT -->
+  <rect x="128" y="82" width="96" height="152" rx="14" fill="#181222" stroke="#DB2777" stroke-width="2"/>
+  <rect x="140" y="122" width="72" height="74" fill="#DB2777" fill-opacity="0.16" stroke="#9D174D" stroke-dasharray="4 2"/>
+  <text x="176" y="108" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#FBCFE8">T-301 IPAT</text>
+  <text x="176" y="156" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#F8FAFC">Tour interm.</text>
+  <text x="176" y="172" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#F472B6">1 150 m3/h</text>
+
+  <!-- T-302 FAT -->
+  <rect x="512" y="82" width="96" height="152" rx="14" fill="#181222" stroke="#DB2777" stroke-width="2"/>
+  <rect x="524" y="122" width="72" height="74" fill="#DB2777" fill-opacity="0.16" stroke="#9D174D" stroke-dasharray="4 2"/>
+  <text x="560" y="108" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#FBCFE8">T-302 FAT</text>
+  <text x="560" y="156" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#F8FAFC">Tour finale</text>
+  <text x="560" y="172" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#F472B6">640 m3/h</text>
+
+  <!-- Pumps & Coolers -->
+  <circle cx="256" cy="274" r="13" fill="#0F2922" stroke="#10B981" stroke-width="1.6"/>
+  <text x="256" y="278" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8" font-weight="700" fill="#6EE7B7">P301</text>
+  <text x="256" y="302" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#10B981">P-301A/B</text>
+
+  <circle cx="368" cy="186" r="20" fill="#131B26" stroke="#F472B6" stroke-width="1.6"/>
+  <polyline points="352,186 361,173 375,199 384,186" fill="none" stroke="#F472B6" stroke-width="1.6"/>
+  <text x="368" y="218" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#F472B6">E-301 (26 MW)</text>
+
+  <circle cx="644" cy="274" r="13" fill="#0F2922" stroke="#10B981" stroke-width="1.6"/>
+  <text x="644" y="278" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8" font-weight="700" fill="#6EE7B7">P302</text>
+  <text x="644" y="302" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#10B981">P-302A</text>
+
+  <circle cx="730" cy="142" r="17" fill="#131B26" stroke="#F472B6" stroke-width="1.6"/>
+  <polyline points="717,142 724,132 736,152 743,142" fill="none" stroke="#F472B6" stroke-width="1.5"/>
+  <text x="760" y="146" font-family="ui-monospace, monospace" font-size="8.5" fill="#F472B6">E-302</text>
+
+  <!-- Note box -->
+  <rect x="688" y="246" width="216" height="76" rx="4" fill="#111821" stroke="#243042"/>
+  <text x="698" y="264" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="#E2E8F0">CONTROLE AZEOTROPE</text>
+  <text x="698" y="280" font-family="sans-serif" font-size="9" fill="#CBD5E1">• Cible AT-301 : 98.50 wt%</text>
+  <text x="698" y="294" font-family="sans-serif" font-size="9" fill="#CBD5E1">• Hors plage = brouillard acide</text>
+  <text x="698" y="308" font-family="sans-serif" font-size="9" fill="#CBD5E1">• FIC-401 module debit FV-401</text>
+</svg>

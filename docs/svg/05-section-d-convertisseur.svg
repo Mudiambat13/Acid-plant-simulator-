@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" width="920" height="350">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#16202C" stroke-width="0.6"/>
+    </pattern>
+  </defs>
+  <rect width="920" height="350" fill="#0C1117"/>
+  <rect width="920" height="350" fill="url(#grid)"/>
+
+  <!-- Header -->
+  <rect x="16" y="14" width="888" height="34" rx="4" fill="#111821" stroke="#243042"/>
+  <text x="30" y="35" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#FBBF24">MODULE D · CONVERTISSEUR CATALYTIQUE 4 LITS (DCDA 3+1) : 2SO2 + O2 &lt;-&gt; 2SO3</text>
+  <text x="890" y="35" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="#34D399">Conversion globale : 99.68%</text>
+
+  <!-- R-201 Vessel -->
+  <rect x="176" y="64" width="270" height="256" rx="14" fill="#131B25" stroke="#64748B" stroke-width="2"/>
+  <text x="311" y="84" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#E2E8F0">CONVERTISSEUR R-201 (V2O5 / Cs)</text>
+
+  <!-- 4 Catalyst Beds -->
+  <rect x="196" y="96" width="230" height="42" rx="4" fill="#EA580C" fill-opacity="0.22" stroke="#EA580C"/>
+  <text x="208" y="114" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#FDE68A">LIT 1 · V2O5</text>
+  <text x="414" y="114" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#34D399">~63% cum.</text>
+  <text x="208" y="130" font-family="ui-monospace, monospace" font-size="9" fill="#E2E8F0">In 420°C -&gt; Out 606°C (TT-301)</text>
+
+  <rect x="196" y="148" width="230" height="42" rx="4" fill="#F97316" fill-opacity="0.22" stroke="#F97316"/>
+  <text x="208" y="166" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#FDE68A">LIT 2 · V2O5</text>
+  <text x="414" y="166" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#34D399">~85% cum.</text>
+  <text x="208" y="182" font-family="ui-monospace, monospace" font-size="9" fill="#E2E8F0">In 445°C -&gt; Out 522°C (TT-302)</text>
+
+  <rect x="196" y="200" width="230" height="42" rx="4" fill="#FB923C" fill-opacity="0.22" stroke="#FB923C"/>
+  <text x="208" y="218" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#FDE68A">LIT 3 · V2O5</text>
+  <text x="414" y="218" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#34D399">~95.5% cum.</text>
+  <text x="208" y="234" font-family="ui-monospace, monospace" font-size="9" fill="#E2E8F0">In 435°C -&gt; Out 468°C (TT-303)</text>
+
+  <rect x="196" y="262" width="230" height="42" rx="4" fill="#F59E0B" fill-opacity="0.25" stroke="#F59E0B" stroke-width="1.4"/>
+  <text x="208" y="280" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#FDE68A">LIT 4 · Promu Cesio (Cs)</text>
+  <text x="414" y="280" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#34D399">99.68% tot.</text>
+  <text x="208" y="296" font-family="ui-monospace, monospace" font-size="9" fill="#E2E8F0">In 415°C -&gt; Out 432°C (TT-304)</text>
+
+  <!-- Inlet from WHB -->
+  <line x1="28" y1="116" x2="172" y2="116" stroke="#FB923C" stroke-width="4"/>
+  <polygon points="168,111 176,116 168,121" fill="#FB923C"/>
+  <text x="100" y="102" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#FDBA74">Depuis WHB E-101</text>
+
+  <!-- Bed 1 -> E-102 -> Bed 2 -->
+  <line x1="446" y1="116" x2="516" y2="116" stroke="#F97316" stroke-width="3"/>
+  <line x1="516" y1="116" x2="516" y2="168" stroke="#FB923C" stroke-width="3"/>
+  <line x1="516" y1="168" x2="450" y2="168" stroke="#FB923C" stroke-width="3"/>
+  <polygon points="454,163 446,168 454,173" fill="#FB923C"/>
+  <circle cx="516" cy="142" r="20" fill="#131B26" stroke="#7DD3FC" stroke-width="1.6"/>
+  <text x="516" y="146" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="#7DD3FC">E-102</text>
+
+  <!-- Bed 2 -> E-201 -> Bed 3 -->
+  <line x1="176" y1="168" x2="108" y2="168" stroke="#F97316" stroke-width="3"/>
+  <line x1="108" y1="168" x2="108" y2="220" stroke="#FB923C" stroke-width="3"/>
+  <line x1="108" y1="220" x2="172" y2="220" stroke="#FB923C" stroke-width="3"/>
+  <polygon points="168,215 176,220 168,225" fill="#FB923C"/>
+  <circle cx="108" cy="194" r="20" fill="#131B26" stroke="#FB923C" stroke-width="1.6"/>
+  <text x="108" y="198" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="#FDBA74">E-201</text>
+
+  <!-- Bed 3 -> E-202 -> IPAT T-301 -> E-202 -> Bed 4 -->
+  <line x1="446" y1="220" x2="564" y2="220" stroke="#FB923C" stroke-width="3.2"/>
+  <polygon points="560,215 568,220 560,225" fill="#FB923C"/>
+  <text x="530" y="211" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#FDBA74">Vers IPAT T-301</text>
+
+  <line x1="568" y1="282" x2="450" y2="282" stroke="#FB923C" stroke-width="3.2"/>
+  <polygon points="454,277 446,282 454,287" fill="#FB923C"/>
+  <text x="530" y="273" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#34D399">Retour de T-301</text>
+  <circle cx="496" cy="251" r="18" fill="#131B26" stroke="#FDBA74" stroke-width="1.6"/>
+  <text x="496" y="255" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" font-weight="700" fill="#FDBA74">E-202</text>
+
+  <!-- Bed 4 -> FAT T-302 -->
+  <line x1="176" y1="282" x2="40" y2="282" stroke="#FB923C" stroke-width="3.5"/>
+  <polygon points="44,277 36,282 44,287" fill="#FB923C"/>
+  <text x="106" y="272" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#F472B6">Vers FAT T-302</text>
+
+  <!-- Engineering Panel -->
+  <rect x="588" y="64" width="316" height="256" rx="5" fill="#111821" stroke="#243042"/>
+  <text x="602" y="86" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#FBBF24">EQUILIBRE DE BODENSTEIN &amp; DCDA</text>
+  <text x="602" y="108" font-family="ui-monospace, monospace" font-size="10" fill="#BAE6FD">ln Kp = 11 300 / T(K) - 10.68</text>
+  <text x="602" y="128" font-family="ui-monospace, monospace" font-size="9.5" fill="#CBD5E1">ΔH° = -98.9 kJ/mol SO2 (~22.8 MWth)</text>
+
+  <rect x="602" y="144" width="288" height="160" rx="4" fill="#0B1017" stroke="#243042"/>
+  <text x="612" y="164" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">1. Reaction exothermique reversible : le refroidissement</text>
+  <text x="612" y="178" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">   inter-passes (E-102, E-201, E-202) deplace Kp.</text>
+  <text x="612" y="198" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">2. Seuil d'amorcage (light-off) : ~385°C (V2O5)</text>
+  <text x="612" y="212" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">   et ~375°C pour le Lit 4 dope au cesium.</text>
+  <text x="612" y="232" font-family="sans-serif" font-size="9.5" fill="#34D399">3. Principe DCDA (Le Chatelier) : extraction de</text>
+  <text x="612" y="246" font-family="sans-serif" font-size="9.5" fill="#34D399">   SO3 dans IPAT T-301 apres le Lit 3, portant</text>
+  <text x="612" y="260" font-family="sans-serif" font-size="9.5" fill="#34D399">   la conversion totale de 95.5% a 99.68%.</text>
+  <text x="612" y="282" font-family="ui-monospace, monospace" font-size="9" fill="#94A3B8">PDT-301 : 17.5 kPa | Activite : 97.5%</text>
+  <text x="612" y="296" font-family="ui-monospace, monospace" font-size="9" fill="#94A3B8">Rejet cheminee AT-203 : &lt; 400 ppmv SO2</text>
+</svg>

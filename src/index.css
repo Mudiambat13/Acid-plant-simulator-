@@ -1,0 +1,144 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-scada-canvas: #0b0f14;
+  --color-scada-stage: #0e141b;
+  --color-scada-panel: #131a24;
+  --color-scada-raised: #192230;
+  --color-scada-border: #243042;
+  --color-scada-border-strong: #334155;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #0b0f14;
+    color: #e2e8f0;
+    font-family: var(--font-sans);
+    letter-spacing: 0.008em;
+    overflow-x: hidden;
+  }
+
+  button:not(:disabled),
+  select:not(:disabled),
+  input[type="range"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+/* SCADA Animated Process Stream Flow */
+@keyframes pipeFlowForward {
+  from {
+    stroke-dashoffset: 32;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes pipeFlowReverse {
+  from {
+    stroke-dashoffset: 0;
+  }
+  to {
+    stroke-dashoffset: 32;
+  }
+}
+
+@keyframes rotorSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes alarmFlash {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+.pipe-flow-fast {
+  animation: pipeFlowForward 0.65s linear infinite;
+}
+
+.pipe-flow-med {
+  animation: pipeFlowForward 1.15s linear infinite;
+}
+
+.pipe-flow-slow {
+  animation: pipeFlowForward 2.1s linear infinite;
+}
+
+.pipe-flow-stopped {
+  animation: none;
+}
+
+.alarm-unack-flash {
+  animation: alarmFlash 1.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pipe-flow-fast,
+  .pipe-flow-med,
+  .pipe-flow-slow,
+  .alarm-unack-flash {
+    animation: none;
+  }
+}
+
+/* Custom Range Input for Industrial Faceplates */
+input[type="range"].scada-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 2px;
+  outline: none;
+}
+
+input[type="range"].scada-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 18px;
+  background: #38bdf8;
+  border: 1px solid #0b0f14;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+input[type="range"].scada-slider::-moz-range-thumb {
+  width: 14px;
+  height: 18px;
+  background: #38bdf8;
+  border: 1px solid #0b0f14;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+/* Subtle industrial scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #0b0f14;
+}
+::-webkit-scrollbar-thumb {
+  background: #243042;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3b4c66;
+}

@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#16202C" stroke-width="0.6"/>
+    </pattern>
+  </defs>
+  <rect width="920" height="420" fill="#0C1117"/>
+  <rect width="920" height="420" fill="url(#grid)"/>
+
+  <!-- Header -->
+  <rect x="16" y="14" width="888" height="36" rx="4" fill="#111821" stroke="#243042"/>
+  <text x="30" y="36" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#E2E8F0">ARCHITECTURE INTEGREE · SULFURPOWER DCDA + CYCLE RANKINE + WTP + POSTE SS-200</text>
+  <text x="890" y="36" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#38BDF8">2 000 t/j H2SO4 | ~28 MWe</text>
+
+  <!-- Domain 1: DCDA Sulfuric Acid -->
+  <rect x="16" y="64" width="888" height="128" rx="5" fill="#10161F" stroke="#2D3B4E" stroke-dasharray="4 3"/>
+  <text x="28" y="82" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#FB923C">1. FILIERE ACIDE SULFURIQUE (DCDA 3+1)</text>
+
+  <!-- Boxes in Domain 1 -->
+  <rect x="28" y="96" width="122" height="78" rx="4" fill="#151E29" stroke="#EAB308" stroke-width="1.4"/>
+  <text x="89" y="116" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#FACC15">A · SOUFRE</text>
+  <text x="89" y="133" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">TK-102 / TK-101</text>
+  <text x="89" y="148" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">FL-101 · P-101A/B</text>
+  <text x="89" y="164" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#94A3B8">26.95 t/h @ 136°C</text>
+
+  <line x1="150" y1="135" x2="176" y2="135" stroke="#EAB308" stroke-width="2.5"/>
+  <polygon points="172,131 180,135 172,139" fill="#EAB308"/>
+
+  <rect x="180" y="96" width="126" height="78" rx="4" fill="#151E29" stroke="#F97316" stroke-width="1.4"/>
+  <text x="243" y="116" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#FB923C">B · FOUR R-101</text>
+  <text x="243" y="133" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">BL-101 · E-100</text>
+  <text x="243" y="148" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#FED7AA">S + O2 -&gt; SO2</text>
+  <text x="243" y="164" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#94A3B8">1055°C | 11.2% SO2</text>
+
+  <line x1="306" y1="135" x2="332" y2="135" stroke="#F97316" stroke-width="3"/>
+  <polygon points="328,131 336,135 328,139" fill="#F97316"/>
+
+  <rect x="336" y="96" width="122" height="78" rx="4" fill="#151E29" stroke="#7DD3FC" stroke-width="1.4"/>
+  <text x="397" y="116" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#7DD3FC">C · WHB E-101</text>
+  <text x="397" y="133" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">Chaudiere tubes</text>
+  <text x="397" y="148" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">1055 -&gt; 420°C</text>
+  <text x="397" y="164" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#BAE6FD">46.8 MWth vapeur</text>
+
+  <line x1="458" y1="135" x2="484" y2="135" stroke="#FB923C" stroke-width="2.5"/>
+  <polygon points="480,131 488,135 480,139" fill="#FB923C"/>
+
+  <rect x="488" y="96" width="126" height="78" rx="4" fill="#151E29" stroke="#F59E0B" stroke-width="1.4"/>
+  <text x="551" y="116" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#FBBF24">D · R-201 4 LITS</text>
+  <text x="551" y="133" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">E-201 / E-202</text>
+  <text x="551" y="148" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#FDE68A">2SO2 + O2 &lt;-&gt; 2SO3</text>
+  <text x="551" y="164" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#34D399">Conv. 99.68%</text>
+
+  <line x1="614" y1="135" x2="640" y2="135" stroke="#FB923C" stroke-width="2.5"/>
+  <polygon points="636,131 644,135 636,139" fill="#FB923C"/>
+
+  <rect x="644" y="96" width="120" height="78" rx="4" fill="#151E29" stroke="#DB2777" stroke-width="1.4"/>
+  <text x="704" y="116" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#F472B6">E · ABSORPTION</text>
+  <text x="704" y="133" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">IPAT T-301 / FAT T-302</text>
+  <text x="704" y="148" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">E-301/302 · FV-402</text>
+  <text x="704" y="164" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#FBCFE8">98.5 wt% H2SO4</text>
+
+  <line x1="764" y1="135" x2="788" y2="135" stroke="#DB2777" stroke-width="2.5"/>
+  <polygon points="784,131 792,135 784,139" fill="#DB2777"/>
+
+  <rect x="792" y="96" width="100" height="78" rx="4" fill="#151E29" stroke="#F472B6" stroke-width="1.4"/>
+  <text x="842" y="116" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#F472B6">F · STOCKAGE</text>
+  <text x="842" y="133" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">4x Tanks 3000 t</text>
+  <text x="842" y="148" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">3 Baies Camions</text>
+  <text x="842" y="164" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#34D399">83.4 t/h</text>
+
+  <!-- Coupling lines down -->
+  <line x1="397" y1="174" x2="397" y2="232" stroke="#7DD3FC" stroke-width="2.5"/>
+  <polygon points="393,228 397,236 401,228" fill="#7DD3FC"/>
+  <text x="405" y="214" font-family="ui-monospace, monospace" font-size="8.5" fill="#7DD3FC">Vapeur + Eco/SH (82.8 MWth)</text>
+
+  <line x1="168" y1="236" x2="168" y2="210" stroke="#38BDF8" stroke-width="2"/>
+  <line x1="168" y1="210" x2="704" y2="210" stroke="#38BDF8" stroke-width="2"/>
+  <line x1="704" y1="210" x2="704" y2="174" stroke="#38BDF8" stroke-width="2"/>
+  <polygon points="700,178 704,170 708,178" fill="#38BDF8"/>
+  <text x="546" y="205" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#38BDF8">Eau DM Dilution Acide (16.2 t/h)</text>
+
+  <!-- Domain 2: Water Treatment -->
+  <rect x="16" y="236" width="268" height="168" rx="5" fill="#10161F" stroke="#2D3B4E" stroke-dasharray="4 3"/>
+  <text x="28" y="254" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#60A5FA">2. TRAITEMENT D'EAU &amp; TOUR CT-501</text>
+
+  <rect x="28" y="266" width="244" height="58" rx="4" fill="#151E29" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="150" y="284" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#BAE6FD">TK-601 -&gt; RO-601 -&gt; MB-601 -&gt; TK-602</text>
+  <text x="150" y="301" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">Clarificateur · Osmose 2 passes · Lits melanges</text>
+  <text x="150" y="316" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#34D399">DM &lt; 0.2 uS/cm (appoint V-501 &amp; FV-402)</text>
+
+  <rect x="28" y="334" width="244" height="58" rx="4" fill="#151E29" stroke="#3B82F6" stroke-width="1.3"/>
+  <text x="150" y="352" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#93C5FD">TOUR AEROREFRIGERANTE CT-501</text>
+  <text x="150" y="369" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">Refroidissement CW condenseur &amp; acide</text>
+  <text x="150" y="384" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#7DD3FC">Bassin 24°C | Circul. 4 950 m3/h</text>
+
+  <!-- Coupling WTP -> Power -->
+  <line x1="284" y1="295" x2="310" y2="295" stroke="#38BDF8" stroke-width="2"/>
+  <polygon points="306,291 314,295 306,299" fill="#38BDF8"/>
+  <line x1="284" y1="363" x2="310" y2="363" stroke="#3B82F6" stroke-width="2"/>
+  <polygon points="306,359 314,363 306,367" fill="#3B82F6"/>
+
+  <!-- Domain 3: Thermal Power Plant -->
+  <rect x="314" y="236" width="296" height="168" rx="5" fill="#10161F" stroke="#2D3B4E" stroke-dasharray="4 3"/>
+  <text x="326" y="254" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#7DD3FC">3. CENTRALE THERMIQUE RANKINE</text>
+
+  <rect x="326" y="266" width="132" height="126" rx="4" fill="#151E29" stroke="#60A5FA" stroke-width="1.3"/>
+  <text x="392" y="286" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#BAE6FD">CHAUDIERE &amp; BFW</text>
+  <text x="392" y="305" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">Degazeur V-501</text>
+  <text x="392" y="321" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">Pompes P-201A/B</text>
+  <text x="392" y="337" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">Eco E-103 · Ballon V-201</text>
+  <text x="392" y="353" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">Surchauffeur E-102</text>
+  <text x="392" y="376" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#7DD3FC">42 bar(g) | 430°C</text>
+
+  <line x1="458" y1="329" x2="474" y2="329" stroke="#7DD3FC" stroke-width="2.5"/>
+  <polygon points="470,325 478,329 470,333" fill="#7DD3FC"/>
+
+  <rect x="478" y="266" width="120" height="126" rx="4" fill="#151E29" stroke="#10B981" stroke-width="1.3"/>
+  <text x="538" y="286" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#6EE7B7">TURBINE &amp; GEN</text>
+  <text x="538" y="305" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">Turbine ST-101</text>
+  <text x="538" y="321" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">3 000 RPM · 50 Hz</text>
+  <text x="538" y="337" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">Condenseur CN-101</text>
+  <text x="538" y="353" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">Alternateur GEN-101</text>
+  <text x="538" y="376" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#34D399">27.85 MWe brut</text>
+
+  <!-- Coupling Power -> Electrical -->
+  <line x1="610" y1="329" x2="636" y2="329" stroke="#10B981" stroke-width="3"/>
+  <polygon points="632,325 640,329 632,333" fill="#10B981"/>
+
+  <!-- Domain 4: Electrical & SS-200 -->
+  <rect x="640" y="236" width="264" height="168" rx="5" fill="#10161F" stroke="#2D3B4E" stroke-dasharray="4 3"/>
+  <text x="652" y="254" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#34D399">4. DISTRIBUTION &amp; POSTE SS-200</text>
+
+  <rect x="652" y="266" width="240" height="58" rx="4" fill="#151E29" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="772" y="284" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#7DD3FC">TABLEAU AUXILIAIRE 6.6 kV</text>
+  <text x="772" y="300" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">TR-102 · CB-104/105/106 · EDG-101 (2.5 MW)</text>
+  <text x="772" y="315" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#94A3B8">Consommation interne ~3.6 - 4.1 MWe</text>
+
+  <rect x="652" y="334" width="240" height="58" rx="4" fill="#151E29" stroke="#10B981" stroke-width="1.3"/>
+  <text x="772" y="352" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#6EE7B7">POSTE CLIENT SS-200 (132/33/11 kV)</text>
+  <text x="772" y="368" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">TR-201/202 · CAP-201 · CB-200 (Ilot/Reseau)</text>
+  <text x="772" y="383" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#34D399">4 Departs (Engrais, Electrolyse, Port, BESS)</text>
+</svg>

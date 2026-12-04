@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#16202C" stroke-width="0.6"/>
+    </pattern>
+    <linearGradient id="flame" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.75"/>
+      <stop offset="60%" stop-color="#EA580C" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#DC2626" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="340" fill="#0C1117"/>
+  <rect width="920" height="340" fill="url(#grid)"/>
+
+  <!-- Header -->
+  <rect x="16" y="14" width="888" height="34" rx="4" fill="#111821" stroke="#243042"/>
+  <text x="30" y="35" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#FB923C">MODULE B · COMBUSTION DU SOUFRE : S(l) + O2(g) -&gt; SO2(g)</text>
+  <text x="890" y="35" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="#FED7AA">ΔH° = -296.83 kJ/mol (-9 258 kJ/kg S)</text>
+
+  <!-- Air Stream -->
+  <line x1="28" y1="168" x2="66" y2="168" stroke="#94A3B8" stroke-width="4"/>
+  <line x1="138" y1="168" x2="180" y2="168" stroke="#94A3B8" stroke-width="4"/>
+  <line x1="256" y1="168" x2="366" y2="168" stroke="#94A3B8" stroke-width="4"/>
+  <line x1="436" y1="168" x2="504" y2="168" stroke="#94A3B8" stroke-width="4"/>
+  <polygon points="500,163 508,168 500,173" fill="#94A3B8"/>
+
+  <!-- Molten Sulfur Gun Input -->
+  <line x1="420" y1="88" x2="514" y2="88" stroke="#EAB308" stroke-width="3.5"/>
+  <line x1="514" y1="88" x2="514" y2="112" stroke="#EAB308" stroke-width="3.5"/>
+  <polygon points="509,108 514,116 519,108" fill="#EAB308"/>
+  <text x="414" y="83" font-family="ui-monospace, monospace" font-size="9.5" fill="#FACC15">Soufre liquide FT-101 (26.95 t/h)</text>
+
+  <!-- Hot SO2 Gas Output -->
+  <line x1="744" y1="142" x2="882" y2="142" stroke="#F97316" stroke-width="6"/>
+  <polygon points="878,136 888,142 878,148" fill="#F97316"/>
+  <text x="815" y="128" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#FB923C">Gaz SO2 1055°C -&gt; WHB</text>
+
+  <!-- FL-201 Air Filter -->
+  <rect x="66" y="134" width="72" height="68" rx="4" fill="#141C26" stroke="#94A3B8" stroke-width="1.6"/>
+  <line x1="86" y1="144" x2="86" y2="192" stroke="#94A3B8" stroke-dasharray="4 3"/>
+  <line x1="118" y1="144" x2="118" y2="192" stroke="#94A3B8" stroke-dasharray="4 3"/>
+  <text x="102" y="218" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#E2E8F0">FL-201</text>
+  <text x="102" y="232" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#94A3B8">Filtre air sec</text>
+
+  <!-- BL-101 Main Blower -->
+  <polygon points="180,140 256,152 256,184 180,196" fill="#0F2922" stroke="#10B981" stroke-width="1.8"/>
+  <text x="218" y="172" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#F8FAFC">BL-101</text>
+  <text x="218" y="218" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#6EE7B7">Soufflante 1.85 MW</text>
+
+  <!-- FV-201 IGV -->
+  <polygon points="292,158 306,168 292,178" fill="#0F2333" stroke="#38BDF8" stroke-width="1.5"/>
+  <polygon points="320,158 306,168 320,178" fill="#0F2333" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="306" y="194" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="#38BDF8">FV-201</text>
+  <text x="306" y="208" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#CBD5E1">FIC-201: 168 kNm3/h</text>
+
+  <!-- E-100 Preheater / Dryer -->
+  <circle cx="401" cy="168" r="34" fill="#131B26" stroke="#94A3B8" stroke-width="1.8"/>
+  <polyline points="374,168 389,150 413,186 428,168" fill="none" stroke="#94A3B8" stroke-width="1.8"/>
+  <text x="401" y="218" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#E2E8F0">E-100</text>
+  <text x="401" y="232" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#94A3B8">Sechage &amp; Prechauff. 92°C</text>
+
+  <!-- R-101 Sulfur Furnace -->
+  <rect x="508" y="96" width="236" height="106" rx="18" fill="#151C26" stroke="#F97316" stroke-width="2"/>
+  <rect x="522" y="110" width="208" height="78" rx="10" fill="url(#flame)"/>
+  <line x1="654" y1="110" x2="654" y2="188" stroke="#0B0F14" stroke-width="4" stroke-dasharray="6 5"/>
+  <text x="588" y="142" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#F8FAFC">FOUR R-101</text>
+  <text x="588" y="160" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#FED7AA">S + O2 -&gt; SO2</text>
+  <text x="692" y="148" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#F8FAFC">1 055°C</text>
+  <text x="692" y="164" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#FDBA74">~69.3 MWth</text>
+
+  <!-- Metrics Strip -->
+  <rect x="28" y="252" width="864" height="70" rx="4" fill="#111821" stroke="#243042"/>
+  <text x="44" y="272" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#E2E8F0">INSTRUMENTATION &amp; CALCUL STOECHIOMETRIQUE</text>
+  <text x="44" y="290" font-family="sans-serif" font-size="10" fill="#CBD5E1">• Composition gaz sortie (AT-101) : ~11.2 % vol SO2 | Exces O2 (AT-102) : ~9.7 % vol | Pression PT-101 : 34.8 kPa(g)</text>
+  <text x="44" y="307" font-family="sans-serif" font-size="10" fill="#CBD5E1">• Controle thermique : TIC-101 regule TT-101 via le debit de soufre FV-101 ; securite ESD coupe immediatement FV-101 si air faible</text>
+</svg>

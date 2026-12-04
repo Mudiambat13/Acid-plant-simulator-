@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" width="920" height="350">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#16202C" stroke-width="0.6"/>
+    </pattern>
+  </defs>
+  <rect width="920" height="350" fill="#0C1117"/>
+  <rect width="920" height="350" fill="url(#grid)"/>
+
+  <!-- Header -->
+  <rect x="16" y="14" width="888" height="34" rx="4" fill="#111821" stroke="#243042"/>
+  <text x="30" y="35" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#38BDF8">MODULE TRAITEMENT D'EAU · CLARIFICATEUR, OSMOSE RO-601, LITS MELANGES &amp; TOUR CT-501</text>
+  <text x="890" y="35" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="#34D399">Eau DM : 0.14 uS/cm</text>
+
+  <!-- Raw Water -> Clarifier TK-601 -->
+  <line x1="22" y1="120" x2="62" y2="120" stroke="#3B82F6" stroke-width="4"/>
+  <polygon points="58,115 66,120 58,125" fill="#3B82F6"/>
+  <text x="24" y="106" font-family="ui-monospace, monospace" font-size="8.5" fill="#93C5FD">Eau brute 132 m3/h</text>
+
+  <rect x="66" y="76" width="84" height="96" rx="5" fill="#101720" stroke="#3B82F6" stroke-width="1.6"/>
+  <rect x="69" y="102" width="78" height="66" fill="#3B82F6" fill-opacity="0.4"/>
+  <text x="108" y="128" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#F8FAFC">TK-601</text>
+  <text x="108" y="144" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#DBEAFE">Clarificateur</text>
+  <text x="108" y="186" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#93C5FD">FT-601 · 72%</text>
+
+  <!-- Top DM Train: TK-601 -> P-601A -> RO-601 -> MB-601 -> TK-602 -> P-602A/B -->
+  <line x1="150" y1="120" x2="274" y2="120" stroke="#3B82F6" stroke-width="3.5"/>
+  <circle cx="212" cy="120" r="14" fill="#0F2922" stroke="#10B981" stroke-width="1.6"/>
+  <text x="212" y="124" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8" font-weight="700" fill="#6EE7B7">P601</text>
+  <text x="212" y="146" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#10B981">P-601A (15 bar)</text>
+
+  <rect x="274" y="92" width="106" height="56" rx="5" fill="#101B29" stroke="#38BDF8" stroke-width="1.8"/>
+  <line x1="284" y1="108" x2="370" y2="108" stroke="#38BDF8" stroke-dasharray="4 3"/>
+  <line x1="284" y1="132" x2="370" y2="132" stroke="#38BDF8" stroke-dasharray="4 3"/>
+  <text x="327" y="124" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#E0F2FE">RO-601</text>
+  <text x="327" y="162" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#7DD3FC">Osmose 2 passes (75%)</text>
+
+  <!-- Reject brine -->
+  <line x1="327" y1="148" x2="327" y2="196" stroke="#64748B" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="336" y="188" font-family="ui-monospace, monospace" font-size="8.5" fill="#94A3B8">Rejet saumure (6.8 m3/h)</text>
+
+  <line x1="380" y1="120" x2="432" y2="120" stroke="#38BDF8" stroke-width="3.5"/>
+  <rect x="432" y="92" width="76" height="56" rx="6" fill="#101B29" stroke="#38BDF8" stroke-width="1.6"/>
+  <text x="470" y="118" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#BAE6FD">MB-601</text>
+  <text x="470" y="134" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#94A3B8">Lits melanges</text>
+  <text x="470" y="162" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#34D399">AT-601: 0.14 uS/cm</text>
+
+  <line x1="508" y1="120" x2="554" y2="120" stroke="#38BDF8" stroke-width="3.5"/>
+  <rect x="554" y="76" width="84" height="96" rx="5" fill="#101720" stroke="#38BDF8" stroke-width="1.6"/>
+  <rect x="557" y="110" width="78" height="58" fill="#38BDF8" fill-opacity="0.45"/>
+  <text x="596" y="128" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#F8FAFC">TK-602</text>
+  <text x="596" y="144" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#E0F2FE">Stock Eau DM</text>
+  <text x="596" y="186" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#7DD3FC">LT-601: 64%</text>
+
+  <!-- DM distribution pumps -> Deaerator & Acid dilution -->
+  <line x1="638" y1="120" x2="736" y2="120" stroke="#38BDF8" stroke-width="3.5"/>
+  <circle cx="688" cy="120" r="14" fill="#0F2922" stroke="#10B981" stroke-width="1.6"/>
+  <text x="688" y="124" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8" font-weight="700" fill="#6EE7B7">P602</text>
+  <text x="688" y="146" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#10B981">P-602A/B</text>
+
+  <line x1="736" y1="92" x2="884" y2="92" stroke="#38BDF8" stroke-width="3"/>
+  <line x1="736" y1="92" x2="736" y2="148" stroke="#38BDF8" stroke-width="3"/>
+  <line x1="736" y1="148" x2="884" y2="148" stroke="#38BDF8" stroke-width="3"/>
+  <polygon points="880,87 888,92 880,97" fill="#38BDF8"/>
+  <polygon points="880,143 888,148 880,153" fill="#38BDF8"/>
+  <text x="880" y="84" text-anchor="end" font-family="ui-monospace, monospace" font-size="9" fill="#7DD3FC">Appoint Degazeur V-501</text>
+  <text x="880" y="140" text-anchor="end" font-family="ui-monospace, monospace" font-size="9" fill="#F472B6">Dilution Acide FV-402</text>
+
+  <!-- Cooling Tower CT-501 Bottom Loop -->
+  <line x1="108" y1="172" x2="108" y2="262" stroke="#3B82F6" stroke-width="3"/>
+  <line x1="108" y1="262" x2="188" y2="262" stroke="#3B82F6" stroke-width="3"/>
+  <polygon points="184,257 192,262 184,267" fill="#3B82F6"/>
+  <text x="116" y="252" font-family="ui-monospace, monospace" font-size="8.5" fill="#93C5FD">Appoint CW (105 m3/h)</text>
+
+  <polygon points="196,318 220,214 316,214 340,318" fill="#0F2922" stroke="#10B981" stroke-width="2"/>
+  <rect x="242" y="200" width="52" height="14" rx="2" fill="#1E293B" stroke="#10B981"/>
+  <line x1="214" y1="252" x2="322" y2="252" stroke="#38BDF8" stroke-dasharray="4 3"/>
+  <line x1="206" y1="282" x2="330" y2="282" stroke="#38BDF8" stroke-dasharray="4 3"/>
+  <text x="268" y="238" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#E0F2FE">CT-501</text>
+  <text x="268" y="302" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#7DD3FC">TT-602: 24.0°C</text>
+
+  <line x1="334" y1="252" x2="546" y2="252" stroke="#60A5FA" stroke-width="3.5"/>
+  <polygon points="338,247 330,252 338,257" fill="#60A5FA"/>
+  <text x="442" y="244" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#93C5FD">Retour CW chaud (33.4°C)</text>
+
+  <line x1="336" y1="296" x2="546" y2="296" stroke="#3B82F6" stroke-width="4"/>
+  <polygon points="542,291 550,296 542,301" fill="#3B82F6"/>
+  <text x="442" y="288" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#7DD3FC">Depart CW froid -&gt; CN-101 &amp; E-301/302</text>
+
+  <!-- Coupling summary -->
+  <rect x="564" y="208" width="340" height="122" rx="4" fill="#111821" stroke="#243042"/>
+  <text x="578" y="228" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#E2E8F0">COUPLAGE PROCEDE &amp; INCIDENTS</text>
+  <text x="578" y="246" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">• Si AT-601 &gt; 0.45 uS/cm (colmatage RO-601), alarme qualite</text>
+  <text x="578" y="262" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">  eau demineralisee declenchee sur le SCADA.</text>
+  <text x="578" y="280" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">• La temperature bassin TT-602 pilote directement le vide</text>
+  <text x="578" y="296" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">  condenseur CN-101 et donc la puissance electrique MW.</text>
+  <text x="578" y="314" font-family="ui-monospace, monospace" font-size="8.5" fill="#94A3B8">Evaporation CT-501 ~1.5% debit + deconcentration ~22 m3/h</text>
+</svg>

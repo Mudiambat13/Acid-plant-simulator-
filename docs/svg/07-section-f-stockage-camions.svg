@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#16202C" stroke-width="0.6"/>
+    </pattern>
+  </defs>
+  <rect width="920" height="360" fill="#0C1117"/>
+  <rect width="920" height="360" fill="url(#grid)"/>
+
+  <!-- Header -->
+  <rect x="16" y="14" width="888" height="34" rx="4" fill="#111821" stroke="#243042"/>
+  <text x="30" y="35" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#F472B6">MODULE F · PARC DE 4 RESERVOIRS (12 000 t) &amp; 3 POSTES CAMIONS-CITERNES</text>
+  <text x="890" y="35" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="#7DD3FC">Expedition nominale : 78 t/h (max 150 t/h)</text>
+
+  <!-- Feed Header -->
+  <line x1="26" y1="68" x2="366" y2="68" stroke="#DB2777" stroke-width="4"/>
+  <text x="30" y="60" font-family="ui-monospace, monospace" font-size="9" fill="#F472B6">H2SO4 98.5% depuis Absorption (83.4 t/h)</text>
+
+  <!-- 4 Tanks -->
+  <g>
+    <!-- Tank 1 -->
+    <line x1="74" y1="68" x2="74" y2="94" stroke="#DB2777" stroke-width="2.5"/>
+    <rect x="40" y="94" width="68" height="104" rx="5" fill="#101720" stroke="#475569" stroke-width="1.6"/>
+    <rect x="43" y="138" width="62" height="56" fill="#DB2777" fill-opacity="0.5"/>
+    <text x="74" y="148" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#F8FAFC">58%</text>
+    <text x="74" y="212" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#E2E8F0">TK-301</text>
+    <text x="74" y="224" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#94A3B8">3 000 t</text>
+    <line x1="54" y1="198" x2="54" y2="242" stroke="#DB2777" stroke-width="2.5"/>
+
+    <!-- Tank 2 -->
+    <line x1="166" y1="68" x2="166" y2="94" stroke="#DB2777" stroke-width="2.5"/>
+    <rect x="132" y="94" width="68" height="104" rx="5" fill="#101720" stroke="#475569" stroke-width="1.6"/>
+    <rect x="135" y="142" width="62" height="52" fill="#DB2777" fill-opacity="0.5"/>
+    <text x="166" y="148" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#F8FAFC">55%</text>
+    <text x="166" y="212" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#E2E8F0">TK-302</text>
+    <text x="166" y="224" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#94A3B8">3 000 t</text>
+    <line x1="146" y1="198" x2="146" y2="242" stroke="#DB2777" stroke-width="2.5"/>
+
+    <!-- Tank 3 -->
+    <line x1="258" y1="68" x2="258" y2="94" stroke="#DB2777" stroke-width="2.5"/>
+    <rect x="224" y="94" width="68" height="104" rx="5" fill="#101720" stroke="#475569" stroke-width="1.6"/>
+    <rect x="227" y="145" width="62" height="49" fill="#DB2777" fill-opacity="0.5"/>
+    <text x="258" y="148" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#F8FAFC">53%</text>
+    <text x="258" y="212" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#E2E8F0">TK-303</text>
+    <text x="258" y="224" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#94A3B8">3 000 t</text>
+    <line x1="238" y1="198" x2="238" y2="242" stroke="#DB2777" stroke-width="2.5"/>
+
+    <!-- Tank 4 -->
+    <line x1="350" y1="68" x2="350" y2="94" stroke="#DB2777" stroke-width="2.5"/>
+    <rect x="316" y="94" width="68" height="104" rx="5" fill="#101720" stroke="#475569" stroke-width="1.6"/>
+    <rect x="319" y="146" width="62" height="48" fill="#DB2777" fill-opacity="0.5"/>
+    <text x="350" y="148" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#F8FAFC">52%</text>
+    <text x="350" y="212" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#E2E8F0">TK-304</text>
+    <text x="350" y="224" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#94A3B8">3 000 t</text>
+    <line x1="330" y1="198" x2="330" y2="242" stroke="#DB2777" stroke-width="2.5"/>
+  </g>
+
+  <!-- Suction Manifold -> P-401A -> 3-Bay Manifold -->
+  <line x1="54" y1="242" x2="520" y2="242" stroke="#DB2777" stroke-width="4"/>
+  <circle cx="456" cy="242" r="15" fill="#0F2922" stroke="#10B981" stroke-width="1.8"/>
+  <text x="456" y="246" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" font-weight="700" fill="#6EE7B7">P401</text>
+  <text x="456" y="270" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#10B981">P-401A (65 kW)</text>
+
+  <line x1="520" y1="106" x2="520" y2="274" stroke="#DB2777" stroke-width="4"/>
+
+  <!-- 3 Truck Loading Bays -->
+  <!-- Bay 1 -->
+  <line x1="520" y1="106" x2="682" y2="106" stroke="#DB2777" stroke-width="3.2"/>
+  <polygon points="678,101 686,106 678,111" fill="#DB2777"/>
+  <polygon points="574,98 588,106 574,114" fill="#0F2333" stroke="#38BDF8" stroke-width="1.4"/>
+  <polygon points="602,98 588,106 602,114" fill="#0F2333" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="588" y="128" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="#38BDF8">XV-401 (54%)</text>
+  <rect x="688" y="76" width="204" height="60" rx="5" fill="#111821" stroke="#DB2777" stroke-width="1.4"/>
+  <rect x="700" y="92" width="76" height="24" rx="10" fill="#182230" stroke="#F472B6" stroke-width="1.4"/>
+  <rect x="702" y="94" width="44" height="20" rx="8" fill="#DB2777" fill-opacity="0.5"/>
+  <path d="M 778,96 L 794,96 L 801,105 L 801,116 L 778,116 Z" fill="#1E293B" stroke="#94A3B8"/>
+  <circle cx="716" cy="122" r="4" fill="#0B0F14" stroke="#94A3B8"/>
+  <circle cx="762" cy="122" r="4" fill="#0B0F14" stroke="#94A3B8"/>
+  <circle cx="790" cy="122" r="4" fill="#0B0F14" stroke="#94A3B8"/>
+  <text x="882" y="98" text-anchor="end" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="#CBD5E1">BAIE 1 · CITERNE</text>
+  <text x="882" y="116" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#F472B6">27.0 t/h</text>
+
+  <!-- Bay 2 -->
+  <line x1="520" y1="190" x2="682" y2="190" stroke="#DB2777" stroke-width="3.2"/>
+  <polygon points="678,185 686,190 678,195" fill="#DB2777"/>
+  <polygon points="574,182 588,190 574,198" fill="#0F2333" stroke="#38BDF8" stroke-width="1.4"/>
+  <polygon points="602,182 588,190 602,198" fill="#0F2333" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="588" y="212" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="#38BDF8">XV-402 (52%)</text>
+  <rect x="688" y="160" width="204" height="60" rx="5" fill="#111821" stroke="#DB2777" stroke-width="1.4"/>
+  <rect x="700" y="176" width="76" height="24" rx="10" fill="#182230" stroke="#F472B6" stroke-width="1.4"/>
+  <rect x="702" y="178" width="42" height="20" rx="8" fill="#DB2777" fill-opacity="0.5"/>
+  <path d="M 778,180 L 794,180 L 801,189 L 801,200 L 778,200 Z" fill="#1E293B" stroke="#94A3B8"/>
+  <circle cx="716" cy="206" r="4" fill="#0B0F14" stroke="#94A3B8"/>
+  <circle cx="762" cy="206" r="4" fill="#0B0F14" stroke="#94A3B8"/>
+  <circle cx="790" cy="206" r="4" fill="#0B0F14" stroke="#94A3B8"/>
+  <text x="882" y="182" text-anchor="end" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="#CBD5E1">BAIE 2 · CITERNE</text>
+  <text x="882" y="200" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#F472B6">26.0 t/h</text>
+
+  <!-- Bay 3 -->
+  <line x1="520" y1="274" x2="682" y2="274" stroke="#DB2777" stroke-width="3.2"/>
+  <polygon points="678,269 686,274 678,279" fill="#DB2777"/>
+  <polygon points="574,266 588,274 574,282" fill="#0F2333" stroke="#38BDF8" stroke-width="1.4"/>
+  <polygon points="602,266 588,274 602,282" fill="#0F2333" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="588" y="296" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="#38BDF8">XV-403 (50%)</text>
+  <rect x="688" y="244" width="204" height="60" rx="5" fill="#111821" stroke="#DB2777" stroke-width="1.4"/>
+  <rect x="700" y="260" width="76" height="24" rx="10" fill="#182230" stroke="#F472B6" stroke-width="1.4"/>
+  <rect x="702" y="262" width="40" height="20" rx="8" fill="#DB2777" fill-opacity="0.5"/>
+  <path d="M 778,264 L 794,264 L 801,273 L 801,284 L 778,284 Z" fill="#1E293B" stroke="#94A3B8"/>
+  <circle cx="716" cy="290" r="4" fill="#0B0F14" stroke="#94A3B8"/>
+  <circle cx="762" cy="290" r="4" fill="#0B0F14" stroke="#94A3B8"/>
+  <circle cx="790" cy="290" r="4" fill="#0B0F14" stroke="#94A3B8"/>
+  <text x="882" y="266" text-anchor="end" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="#CBD5E1">BAIE 3 · CITERNE</text>
+  <text x="882" y="284" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#F472B6">25.0 t/h</text>
+
+  <!-- Summary note -->
+  <rect x="34" y="282" width="460" height="62" rx="4" fill="#111821" stroke="#243042"/>
+  <text x="48" y="302" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#E2E8F0">GESTION DYNAMIQUE DU PARC</text>
+  <text x="48" y="319" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">• Chaque reservoir (TK-301..304) est isolable individuellement ; equilibrage automatique</text>
+  <text x="48" y="334" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">• Chaque bras camion (XV-401..403) fournit jusqu'a 50 t/h alimente par P-401A</text>
+</svg>

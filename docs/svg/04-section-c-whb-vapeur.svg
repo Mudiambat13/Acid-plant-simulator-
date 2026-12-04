@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" width="920" height="350">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#16202C" stroke-width="0.6"/>
+    </pattern>
+  </defs>
+  <rect width="920" height="350" fill="#0C1117"/>
+  <rect width="920" height="350" fill="url(#grid)"/>
+
+  <!-- Header -->
+  <rect x="16" y="14" width="888" height="34" rx="4" fill="#111821" stroke="#243042"/>
+  <text x="30" y="35" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#7DD3FC">MODULE C &amp; VAPEUR HP · WHB E-101, BALLON V-201, ECONOMISEUR E-103 &amp; SURCHAUFFEUR E-102</text>
+  <text x="890" y="35" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="#34D399">Total recupere : ~82.8 MWth</text>
+
+  <!-- Hot Gas through WHB -->
+  <line x1="28" y1="112" x2="112" y2="112" stroke="#F97316" stroke-width="5"/>
+  <polygon points="108,107 116,112 108,117" fill="#F97316"/>
+  <text x="70" y="98" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#FB923C">Gaz 1055°C</text>
+
+  <line x1="288" y1="112" x2="366" y2="112" stroke="#FB923C" stroke-width="5"/>
+  <polygon points="362,107 370,112 362,117" fill="#FB923C"/>
+  <text x="328" y="98" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#FDBA74">420°C -&gt; R-201</text>
+
+  <!-- WHB E-101 -->
+  <rect x="116" y="72" width="172" height="82" rx="8" fill="#121D28" stroke="#7DD3FC" stroke-width="1.8"/>
+  <line x1="130" y1="90" x2="274" y2="90" stroke="#F97316" stroke-width="2.5" stroke-opacity="0.7"/>
+  <line x1="130" y1="106" x2="274" y2="106" stroke="#F97316" stroke-width="2.5" stroke-opacity="0.7"/>
+  <line x1="130" y1="122" x2="274" y2="122" stroke="#F97316" stroke-width="2.5" stroke-opacity="0.7"/>
+  <line x1="130" y1="138" x2="274" y2="138" stroke="#F97316" stroke-width="2.5" stroke-opacity="0.7"/>
+  <text x="202" y="110" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#F8FAFC">WHB E-101</text>
+  <text x="202" y="128" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#BAE6FD">46.8 MWth</text>
+
+  <!-- Riser & Downcomer between E-101 and V-201 -->
+  <line x1="176" y1="154" x2="176" y2="210" stroke="#7DD3FC" stroke-width="3.5"/>
+  <line x1="176" y1="210" x2="438" y2="210" stroke="#7DD3FC" stroke-width="3.5"/>
+  <line x1="438" y1="210" x2="438" y2="152" stroke="#7DD3FC" stroke-width="3.5"/>
+  <text x="307" y="203" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#7DD3FC">Circulation naturelle (eau + vapeur sat.)</text>
+
+  <!-- V-201 Steam Drum -->
+  <rect x="406" y="76" width="166" height="76" rx="22" fill="#0F1824" stroke="#7DD3FC" stroke-width="2"/>
+  <rect x="418" y="114" width="142" height="30" rx="8" fill="#2563EB" fill-opacity="0.45"/>
+  <text x="489" y="102" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#F8FAFC">BALLON V-201</text>
+  <text x="489" y="122" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#BAE6FD">LT-201: 50% | PT-201: 43.2 bar</text>
+
+  <!-- Superheater E-102 -> Main Steam -->
+  <line x1="572" y1="112" x2="640" y2="112" stroke="#7DD3FC" stroke-width="4.5"/>
+  <circle cx="672" cy="112" r="32" fill="#131B26" stroke="#7DD3FC" stroke-width="1.8"/>
+  <polyline points="646,112 660,94 684,130 698,112" fill="none" stroke="#7DD3FC" stroke-width="1.8"/>
+  <text x="672" y="160" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#BAE6FD">E-102 SH</text>
+  <text x="672" y="174" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#7DD3FC">16.3 MWth</text>
+
+  <line x1="704" y1="112" x2="884" y2="112" stroke="#7DD3FC" stroke-width="5"/>
+  <polygon points="880,107 888,112 880,117" fill="#7DD3FC"/>
+  <text x="796" y="98" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#E0F2FE">Vapeur HP 42 bar / 430°C</text>
+  <text x="796" y="128" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#7DD3FC">FT-301: 105.2 t/h -&gt; ST-101</text>
+
+  <!-- BFW Train: V-501 -> P-201A/B -> LV-201 -> E-103 -> V-201 -->
+  <line x1="126" y1="262" x2="489" y2="262" stroke="#3B82F6" stroke-width="3.5"/>
+  <line x1="489" y1="262" x2="489" y2="152" stroke="#3B82F6" stroke-width="3.5"/>
+  <polygon points="484,156 489,148 494,156" fill="#3B82F6"/>
+
+  <!-- Deaerator V-501 -->
+  <rect x="34" y="238" width="92" height="50" rx="10" fill="#101B29" stroke="#3B82F6" stroke-width="1.6"/>
+  <text x="80" y="261" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#DBEAFE">V-501</text>
+  <text x="80" y="276" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#93C5FD">Degazeur 105°C</text>
+
+  <!-- P-201A -->
+  <circle cx="194" cy="262" r="14" fill="#0F2922" stroke="#10B981" stroke-width="1.8"/>
+  <text x="194" y="266" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" font-weight="700" fill="#6EE7B7">P201</text>
+  <text x="194" y="290" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#10B981">P-201A/B (54 bar)</text>
+
+  <!-- LV-201 -->
+  <polygon points="274,252 288,262 274,272" fill="#0F2333" stroke="#38BDF8" stroke-width="1.5"/>
+  <polygon points="302,252 288,262 302,272" fill="#0F2333" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="288" y="288" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#38BDF8">LV-201 (LIC-201)</text>
+
+  <!-- E-103 Economizer -->
+  <circle cx="386" cy="262" r="24" fill="#131B26" stroke="#60A5FA" stroke-width="1.8"/>
+  <polyline points="366,262 376,248 396,276 406,262" fill="none" stroke="#60A5FA" stroke-width="1.6"/>
+  <text x="386" y="300" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="#93C5FD">E-103 Eco (19.7 MWth)</text>
+
+  <!-- Equations Box -->
+  <rect x="556" y="198" width="348" height="128" rx="4" fill="#111821" stroke="#243042"/>
+  <text x="570" y="218" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#E2E8F0">BILAN MASSE &amp; THERMODYNAMIQUE</text>
+  <text x="570" y="238" font-family="ui-monospace, monospace" font-size="9.5" fill="#7DD3FC">dM/dt = m_BFW - m_vapeur - m_purge</text>
+  <text x="570" y="256" font-family="ui-monospace, monospace" font-size="9.5" fill="#BAE6FD">m_vapeur = (Q_WHB + Q_SH + Q_ECO) / (h1 - hf)</text>
+  <text x="570" y="276" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">• Enthalpie vapeur HP : h1 ~ 3 282 kJ/kg (IAPWS-IF97)</text>
+  <text x="570" y="293" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">• PIC-301 regule la pression collecteur PT-301 via PV-301</text>
+  <text x="570" y="310" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">• Appoint d'eau DM depuis TK-602 vers degazeur V-501</text>
+</svg>

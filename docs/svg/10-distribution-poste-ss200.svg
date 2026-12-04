@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#16202C" stroke-width="0.6"/>
+    </pattern>
+  </defs>
+  <rect width="920" height="380" fill="#0C1117"/>
+  <rect width="920" height="380" fill="url(#grid)"/>
+
+  <!-- Header -->
+  <rect x="16" y="14" width="888" height="34" rx="4" fill="#111821" stroke="#243042"/>
+  <text x="30" y="35" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#34D399">MODULE ELECTRIQUE · JEU DE BARRES 11 kV / 6.6 kV AUX / EXPORT 132 kV &amp; POSTE SS-200</text>
+  <text x="890" y="35" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="#38BDF8">Export Net : ~24.2 MWe</text>
+
+  <!-- Left: GEN-101 -> CB-102 -> 11 kV Bus -> TR-101 -> CB-101 -> 132 kV Bus -->
+  <circle cx="56" cy="116" r="24" fill="#0F2922" stroke="#10B981" stroke-width="2"/>
+  <text x="56" y="114" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#F8FAFC">GEN-101</text>
+  <text x="56" y="128" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#6EE7B7">27.85 MW</text>
+
+  <line x1="80" y1="116" x2="188" y2="116" stroke="#10B981" stroke-width="4"/>
+  <rect x="116" y="106" width="20" height="20" fill="#064E3B" stroke="#10B981" stroke-width="1.6"/>
+  <text x="126" y="140" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#CBD5E1">CB-102</text>
+
+  <!-- 11 kV Bus -->
+  <line x1="188" y1="78" x2="188" y2="196" stroke="#10B981" stroke-width="5"/>
+  <text x="188" y="68" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#6EE7B7">BUS 11 kV</text>
+
+  <!-- Step-up TR-101 -> CB-101 -> 132 kV -> SS-200 -->
+  <line x1="188" y1="116" x2="472" y2="116" stroke="#10B981" stroke-width="4"/>
+  <circle cx="258" cy="116" r="14" fill="#0F1722" stroke="#10B981" stroke-width="1.6"/>
+  <circle cx="276" cy="116" r="14" fill="none" stroke="#10B981" stroke-width="1.6"/>
+  <text x="267" y="146" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#CBD5E1">TR-101 (40 MVA)</text>
+
+  <rect x="336" y="106" width="20" height="20" fill="#064E3B" stroke="#10B981" stroke-width="1.6"/>
+  <text x="346" y="140" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#CBD5E1">CB-101</text>
+  <text x="414" y="106" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#34D399">132 kV Export</text>
+
+  <!-- Aux Transformer TR-102 -> 6.6 kV MCCs + EDG-101 -->
+  <line x1="188" y1="184" x2="188" y2="256" stroke="#38BDF8" stroke-width="3"/>
+  <line x1="188" y1="256" x2="404" y2="256" stroke="#38BDF8" stroke-width="3"/>
+  <circle cx="234" cy="256" r="12" fill="#0F1722" stroke="#38BDF8" stroke-width="1.6"/>
+  <circle cx="250" cy="256" r="12" fill="none" stroke="#38BDF8" stroke-width="1.6"/>
+  <text x="242" y="282" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#7DD3FC">TR-102 (8 MVA)</text>
+
+  <!-- 6.6 kV Bus -->
+  <line x1="48" y1="308" x2="404" y2="308" stroke="#38BDF8" stroke-width="4.5"/>
+  <line x1="318" y1="256" x2="318" y2="308" stroke="#38BDF8" stroke-width="3"/>
+  <text x="366" y="298" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="#7DD3FC">BUS 6.6 kV</text>
+
+  <!-- EDG-101 -->
+  <rect x="34" y="220" width="96" height="44" rx="4" fill="#131B26" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="82" y="239" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#FBBF24">EDG-101</text>
+  <text x="82" y="254" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#CBD5E1">Diesel 2.5 MW</text>
+  <line x1="82" y1="264" x2="82" y2="308" stroke="#F59E0B" stroke-width="2" stroke-dasharray="4 3"/>
+
+  <!-- 3 MCC Breakers -->
+  <rect x="112" y="324" width="90" height="40" rx="4" fill="#111821" stroke="#38BDF8"/>
+  <text x="157" y="341" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" font-weight="700" fill="#E2E8F0">CB-104 Acide</text>
+  <text x="157" y="355" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8" fill="#FB923C">~2 370 kW</text>
+  <line x1="157" y1="308" x2="157" y2="324" stroke="#38BDF8" stroke-width="2"/>
+
+  <rect x="210" y="324" width="92" height="40" rx="4" fill="#111821" stroke="#38BDF8"/>
+  <text x="256" y="341" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" font-weight="700" fill="#E2E8F0">CB-105 Vapeur</text>
+  <text x="256" y="355" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8" fill="#7DD3FC">~1 245 kW</text>
+  <line x1="256" y1="308" x2="256" y2="324" stroke="#38BDF8" stroke-width="2"/>
+
+  <rect x="310" y="324" width="92" height="40" rx="4" fill="#111821" stroke="#38BDF8"/>
+  <text x="356" y="341" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" font-weight="700" fill="#E2E8F0">CB-106 WTP</text>
+  <text x="356" y="355" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8" fill="#38BDF8">~480 kW</text>
+  <line x1="356" y1="308" x2="356" y2="324" stroke="#38BDF8" stroke-width="2"/>
+
+  <!-- Right: SS-200 Substation -->
+  <rect x="472" y="64" width="432" height="300" rx="6" fill="#0F1821" stroke="#10B981" stroke-width="1.8"/>
+  <text x="488" y="86" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#6EE7B7">POSTE DE TRANSFORMATION &amp; UTILISATION SS-200</text>
+
+  <!-- 132 kV Bus inside SS-200 -->
+  <line x1="488" y1="116" x2="774" y2="116" stroke="#10B981" stroke-width="4.5"/>
+  <text x="630" y="106" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#6EE7B7">Jeu de barres 132 kV</text>
+
+  <!-- CB-200 Utility Grid -->
+  <line x1="774" y1="116" x2="824" y2="116" stroke="#38BDF8" stroke-width="3"/>
+  <rect x="814" y="104" width="22" height="22" fill="#064E3B" stroke="#10B981" stroke-width="1.5"/>
+  <text x="825" y="139" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8" fill="#CBD5E1">CB-200</text>
+  <text x="866" y="114" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#7DD3FC">Reseau</text>
+  <text x="866" y="126" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#7DD3FC">National</text>
+
+  <!-- TR-201 (132/33 kV) + CAP-201 -->
+  <line x1="560" y1="116" x2="560" y2="190" stroke="#38BDF8" stroke-width="3"/>
+  <circle cx="560" cy="148" r="11" fill="#0F1722" stroke="#38BDF8" stroke-width="1.5"/>
+  <circle cx="560" cy="162" r="11" fill="none" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="578" y="158" font-family="ui-monospace, monospace" font-size="8.5" fill="#BAE6FD">TR-201 (30 MVA)</text>
+  <line x1="494" y1="190" x2="660" y2="190" stroke="#38BDF8" stroke-width="4"/>
+  <text x="500" y="182" font-family="ui-monospace, monospace" font-size="8.5" font-weight="700" fill="#7DD3FC">33 kV</text>
+
+  <rect x="616" y="142" width="54" height="28" rx="3" fill="#131B26" stroke="#34D399"/>
+  <text x="643" y="160" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8" fill="#6EE7B7">CAP-201</text>
+  <line x1="643" y1="170" x2="643" y2="190" stroke="#34D399" stroke-width="2"/>
+
+  <!-- TR-202 (132/11 kV) -->
+  <line x1="744" y1="116" x2="744" y2="190" stroke="#F59E0B" stroke-width="3"/>
+  <circle cx="744" cy="148" r="11" fill="#0F1722" stroke="#F59E0B" stroke-width="1.5"/>
+  <circle cx="744" cy="162" r="11" fill="none" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="762" y="158" font-family="ui-monospace, monospace" font-size="8.5" fill="#FDE68A">TR-202 (20 MVA)</text>
+  <line x1="686" y1="190" x2="884" y2="190" stroke="#F59E0B" stroke-width="4"/>
+  <text x="876" y="182" text-anchor="end" font-family="ui-monospace, monospace" font-size="8.5" font-weight="700" fill="#FBBF24">11 kV</text>
+
+  <!-- 4 Consumer Feeders -->
+  <line x1="534" y1="190" x2="534" y2="232" stroke="#38BDF8" stroke-width="2"/>
+  <rect x="488" y="232" width="92" height="62" rx="4" fill="#131B26" stroke="#38BDF8"/>
+  <text x="534" y="250" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" font-weight="700" fill="#BAE6FD">CB-201</text>
+  <text x="534" y="265" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#CBD5E1">Usine Engrais</text>
+  <text x="534" y="281" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#34D399">10.8 MW</text>
+
+  <line x1="636" y1="190" x2="636" y2="232" stroke="#38BDF8" stroke-width="2"/>
+  <rect x="590" y="232" width="92" height="62" rx="4" fill="#131B26" stroke="#38BDF8"/>
+  <text x="636" y="250" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" font-weight="700" fill="#BAE6FD">CB-202</text>
+  <text x="636" y="265" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#CBD5E1">Electrolyse</text>
+  <text x="636" y="281" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#34D399">6.5 MW</text>
+
+  <line x1="738" y1="190" x2="738" y2="232" stroke="#F59E0B" stroke-width="2"/>
+  <rect x="692" y="232" width="92" height="62" rx="4" fill="#131B26" stroke="#F59E0B"/>
+  <text x="738" y="250" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" font-weight="700" fill="#FDE68A">CB-203</text>
+  <text x="738" y="265" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#CBD5E1">Port / Ville</text>
+  <text x="738" y="281" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#FBBF24">4.4 MW</text>
+
+  <line x1="840" y1="190" x2="840" y2="232" stroke="#F59E0B" stroke-width="2"/>
+  <rect x="794" y="232" width="92" height="62" rx="4" fill="#131B26" stroke="#F59E0B"/>
+  <text x="840" y="250" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" font-weight="700" fill="#FDE68A">CB-204</text>
+  <text x="840" y="265" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#CBD5E1">BESS / Banc</text>
+  <text x="840" y="281" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#FBBF24">1.2 MW</text>
+
+  <rect x="488" y="306" width="398" height="44" rx="4" fill="#0B1017" stroke="#243042"/>
+  <text x="500" y="324" font-family="sans-serif" font-size="9" fill="#CBD5E1">• Mode Raccorde (CB-200 ferme) : surplus injecte / deficit importe du reseau national</text>
+  <text x="500" y="339" font-family="sans-serif" font-size="9" fill="#CBD5E1">• Mode Ilote (CB-200 ouvert) : frequence 50 Hz et tension pilotees par GEN-101</text>
+</svg>

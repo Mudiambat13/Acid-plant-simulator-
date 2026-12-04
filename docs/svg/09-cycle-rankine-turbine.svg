@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#16202C" stroke-width="0.6"/>
+    </pattern>
+  </defs>
+  <rect width="920" height="340" fill="#0C1117"/>
+  <rect width="920" height="340" fill="url(#grid)"/>
+
+  <!-- Header -->
+  <rect x="16" y="14" width="888" height="34" rx="4" fill="#111821" stroke="#243042"/>
+  <text x="30" y="35" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#6EE7B7">MODULE CYCLE RANKINE · TURBINE ST-101, ALTERNATEUR GEN-101 &amp; CONDENSEUR CN-101</text>
+  <text x="890" y="35" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="#7DD3FC">Rendement Rankine : 33.6%</text>
+
+  <!-- HP Steam In -->
+  <line x1="28" y1="126" x2="256" y2="126" stroke="#7DD3FC" stroke-width="6"/>
+  <polygon points="252,120 262,126 252,132" fill="#7DD3FC"/>
+  <text x="108" y="108" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#BAE6FD">Vapeur HP 42 bar / 430°C</text>
+  <text x="108" y="146" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#7DD3FC">FT-301 : 105.2 t/h</text>
+
+  <!-- Governor Valve TV-101 -->
+  <polygon points="182,116 196,126 182,136" fill="#0F2333" stroke="#38BDF8" stroke-width="1.6"/>
+  <polygon points="210,116 196,126 210,136" fill="#0F2333" stroke="#38BDF8" stroke-width="1.6"/>
+  <text x="196" y="152" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="#38BDF8">TV-101 (SIC-501)</text>
+
+  <!-- Turbine ST-101 -->
+  <polygon points="262,96 426,70 426,184 262,158" fill="#0F2922" stroke="#10B981" stroke-width="2.2"/>
+  <line x1="306" y1="90" x2="306" y2="164" stroke="#475569" stroke-dasharray="3 3"/>
+  <line x1="352" y1="82" x2="352" y2="172" stroke="#475569" stroke-dasharray="3 3"/>
+  <line x1="392" y1="76" x2="392" y2="178" stroke="#475569" stroke-dasharray="3 3"/>
+  <text x="344" y="122" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#F8FAFC">ST-101</text>
+  <text x="344" y="140" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#CBD5E1">3 000 RPM · eta 82.1%</text>
+
+  <!-- Shaft + GEN-101 -->
+  <line x1="426" y1="126" x2="492" y2="126" stroke="#CBD5E1" stroke-width="6"/>
+  <circle cx="534" cy="126" r="42" fill="#0F2922" stroke="#10B981" stroke-width="2.4"/>
+  <text x="534" y="120" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#F8FAFC">GEN-101</text>
+  <text x="534" y="138" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#6EE7B7">27.85 MW</text>
+  <text x="534" y="152" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#94A3B8">11 kV · 50 Hz</text>
+
+  <line x1="576" y1="126" x2="646" y2="126" stroke="#10B981" stroke-width="4.5"/>
+  <polygon points="642,121 650,126 642,131" fill="#10B981"/>
+  <text x="614" y="114" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#34D399">Vers CB-102</text>
+
+  <!-- Exhaust -> CN-101 Condenser -->
+  <line x1="344" y1="171" x2="344" y2="218" stroke="#7DD3FC" stroke-width="7"/>
+  <polygon points="338,214 344,224 350,214" fill="#7DD3FC"/>
+
+  <rect x="268" y="224" width="152" height="84" rx="10" fill="#101B29" stroke="#3B82F6" stroke-width="1.8"/>
+  <polyline points="284,264 310,248 344,282 378,248 404,264" fill="none" stroke="#60A5FA" stroke-width="1.8"/>
+  <text x="344" y="246" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#DBEAFE">CN-101 Condenseur</text>
+  <text x="344" y="297" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#93C5FD">PT-501: 0.080 bar(a) | 54.1 MWth</text>
+
+  <!-- Condensate Return + CW Pumps -->
+  <line x1="268" y1="274" x2="40" y2="274" stroke="#3B82F6" stroke-width="3.5"/>
+  <polygon points="44,269 36,274 44,279" fill="#3B82F6"/>
+  <text x="148" y="264" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#60A5FA">Condensat vers Degazeur V-501</text>
+
+  <line x1="560" y1="266" x2="424" y2="266" stroke="#3B82F6" stroke-width="3.5"/>
+  <polygon points="428,261 420,266 428,271" fill="#3B82F6"/>
+  <circle cx="516" cy="246" r="12" fill="#0F2922" stroke="#10B981" stroke-width="1.5"/>
+  <text x="516" y="250" text-anchor="middle" font-family="ui-monospace, monospace" font-size="7.5" fill="#6EE7B7">CW-A</text>
+  <circle cx="516" cy="292" r="12" fill="#0F2922" stroke="#10B981" stroke-width="1.5"/>
+  <text x="516" y="296" text-anchor="middle" font-family="ui-monospace, monospace" font-size="7.5" fill="#6EE7B7">CW-B</text>
+  <text x="568" y="270" font-family="ui-monospace, monospace" font-size="8.5" fill="#93C5FD">CW depuis CT-501 (4950 m3/h)</text>
+
+  <!-- Equations box -->
+  <rect x="656" y="66" width="248" height="248" rx="5" fill="#111821" stroke="#243042"/>
+  <text x="670" y="88" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#6EE7B7">DETENTE DE MOLLIER &amp; PUISSANCE</text>
+  <text x="670" y="112" font-family="ui-monospace, monospace" font-size="9.5" fill="#BAE6FD">P_elec = m_vap * Δhs * η_t * η_g</text>
+  <text x="670" y="132" font-family="ui-monospace, monospace" font-size="9" fill="#CBD5E1">Δhs (43 bar/430°C -&gt; 0.08 bar)</text>
+  <text x="670" y="148" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#34D399">   = 1 192 kJ/kg</text>
+  <rect x="670" y="166" width="220" height="132" rx="4" fill="#0B1017" stroke="#243042"/>
+  <text x="680" y="186" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">• Rendement isentropique η_t ajuste</text>
+  <text x="680" y="200" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">  selon courbe de charge Willans.</text>
+  <text x="680" y="220" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">• Vide degrade (encrassement CN-101</text>
+  <text x="680" y="234" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">  ou CW chaud) -&gt; chute nette de MW.</text>
+  <text x="680" y="254" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">• Declenchement vibration VT-501 ou</text>
+  <text x="680" y="268" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">  ESD ferme TV-101 en &lt; 0.2 s.</text>
+  <text x="680" y="288" font-family="ui-monospace, monospace" font-size="8.5" fill="#94A3B8">Rendement specifique : 333.9 kWh/t</text>
+</svg>

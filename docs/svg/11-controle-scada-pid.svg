@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#16202C" stroke-width="0.6"/>
+    </pattern>
+  </defs>
+  <rect width="920" height="340" fill="#0C1117"/>
+  <rect width="920" height="340" fill="url(#grid)"/>
+
+  <!-- Header -->
+  <rect x="16" y="14" width="888" height="34" rx="4" fill="#111821" stroke="#243042"/>
+  <text x="30" y="35" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#38BDF8">MODULE CONTROLE-COMMANDE · BOUCLES PID ISA, INSTRUMENTATION &amp; ALARMES ISA-18.2</text>
+  <text x="890" y="35" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="#94A3B8">Pas fixe Δt · x1 / x2 / x5 / x10</text>
+
+  <!-- Left: PID Block Diagram -->
+  <rect x="24" y="64" width="440" height="256" rx="5" fill="#111821" stroke="#243042"/>
+  <text x="38" y="84" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">ARCHITECTURE REGULATEUR PID DISCRET (ANTI-WINDUP)</text>
+
+  <!-- Setpoint SP -->
+  <text x="42" y="138" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#38BDF8">SP</text>
+  <line x1="60" y1="134" x2="96" y2="134" stroke="#38BDF8" stroke-width="2.2"/>
+  <polygon points="92,130 99,134 92,138" fill="#38BDF8"/>
+
+  <!-- Summing Junction -->
+  <circle cx="110" cy="134" r="11" fill="#0B1017" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="110" y="138" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#F8FAFC">+/-</text>
+  <line x1="121" y1="134" x2="162" y2="134" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="142" y="126" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#94A3B8">e(t)</text>
+
+  <!-- PID Block -->
+  <rect x="162" y="106" width="128" height="56" rx="4" fill="#151E29" stroke="#38BDF8" stroke-width="1.6"/>
+  <text x="226" y="126" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#7DD3FC">PID PARALLELE</text>
+  <text x="226" y="142" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#CBD5E1">Kp · (e + 1/Ti∫e + Td·de/dt)</text>
+  <text x="226" y="155" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#34D399">Transfert sans a-coup</text>
+
+  <line x1="290" y1="134" x2="334" y2="134" stroke="#34D399" stroke-width="2"/>
+  <polygon points="330,130 338,134 330,138" fill="#34D399"/>
+  <text x="312" y="126" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#6EE7B7">OP %</text>
+
+  <!-- Process / Valve Block -->
+  <rect x="338" y="106" width="108" height="56" rx="4" fill="#151E29" stroke="#F97316" stroke-width="1.5"/>
+  <text x="392" y="128" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#FB923C">VANNE &amp; PROCEDE</text>
+  <text x="392" y="146" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#CBD5E1">0 - 100 % ouverture</text>
+
+  <!-- Feedback PV -->
+  <line x1="392" y1="162" x2="392" y2="188" stroke="#94A3B8" stroke-width="2"/>
+  <line x1="392" y1="188" x2="110" y2="188" stroke="#94A3B8" stroke-width="2"/>
+  <line x1="110" y1="188" x2="110" y2="148" stroke="#94A3B8" stroke-width="2"/>
+  <polygon points="106,152 110,144 114,152" fill="#94A3B8"/>
+  <text x="252" y="182" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8.5" fill="#CBD5E1">Mesure PV (Transmetteur ISA)</text>
+
+  <!-- 7 PID Table -->
+  <rect x="38" y="204" width="412" height="104" rx="4" fill="#0B1017" stroke="#243042"/>
+  <text x="48" y="220" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="#7DD3FC">7 BOUCLES DE REGULATION ACTIVES</text>
+  <text x="48" y="236" font-family="ui-monospace, monospace" font-size="8.5" fill="#CBD5E1">• TIC-101 : Temp. Four TT-101 -&gt; FV-101 (Soufre)</text>
+  <text x="48" y="250" font-family="ui-monospace, monospace" font-size="8.5" fill="#CBD5E1">• FIC-201 : Debit Air FT-201  -&gt; FV-201 (Soufflante)</text>
+  <text x="48" y="264" font-family="ui-monospace, monospace" font-size="8.5" fill="#CBD5E1">• LIC-201 : Niveau Ballon LT-201 -&gt; LV-201 (BFW)</text>
+  <text x="48" y="278" font-family="ui-monospace, monospace" font-size="8.5" fill="#CBD5E1">• PIC-301 : Pression Vapeur PT-301 -&gt; PV-301 (Dump)</text>
+  <text x="48" y="292" font-family="ui-monospace, monospace" font-size="8.5" fill="#CBD5E1">• SIC-501 : Vitesse ST-501 -&gt; TV-101 | FIC-401 | AIC-301</text>
+
+  <!-- Right: Instrumentation, Alarms, Faults & Exports -->
+  <rect x="482" y="64" width="414" height="256" rx="5" fill="#111821" stroke="#243042"/>
+  <text x="496" y="84" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#E2E8F0">SUPERVISION ISA-18.2, PANNES &amp; ANALYTICS</text>
+
+  <rect x="496" y="96" width="386" height="66" rx="4" fill="#0B1017" stroke="#EF4444" stroke-opacity="0.6"/>
+  <text x="508" y="114" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#FCA5A5">BANDEAU &amp; CONSOLE D'ALARMES ISA-18.2</text>
+  <text x="508" y="130" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">• 4 priorites : CRITICAL, HIGH, MEDIUM, LOW (clignotement si non acquittee)</text>
+  <text x="508" y="146" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">• Seuils LO-LO / LO / HI / HI-HI sur ~39 transmetteurs TT, PT, FT, LT, AT, VT, WT</text>
+
+  <rect x="496" y="172" width="386" height="68" rx="4" fill="#0B1017" stroke="#F59E0B" stroke-opacity="0.6"/>
+  <text x="508" y="190" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#FDE68A">MODE FORMATION · 8 SCENARIOS DE PANNE INJECTABLES</text>
+  <text x="508" y="206" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">• Declenchement P-101A, P-201A, P-301A, pompage soufflante BL-101,</text>
+  <text x="508" y="221" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">  empoisonnement R-201, encrassement condenseur/RO-601, surcharge TR-201</text>
+
+  <rect x="496" y="250" width="386" height="56" rx="4" fill="#0B1017" stroke="#10B981" stroke-opacity="0.6"/>
+  <text x="508" y="268" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#6EE7B7">HISTORIEN, BILAN ENERGETIQUE &amp; RAPPORTS</text>
+  <text x="508" y="284" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">• Tendances multi-courbes (6 plumes), diagramme de Sankey 1er principe,</text>
+  <text x="508" y="299" font-family="sans-serif" font-size="9.5" fill="#CBD5E1">  et export direct CSV / PDF (jsPDF) cote navigateur.</text>
+</svg>
